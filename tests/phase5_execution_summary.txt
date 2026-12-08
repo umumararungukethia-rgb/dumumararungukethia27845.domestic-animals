@@ -1,0 +1,6 @@
+PHASE V EXECUTION SUMMARY (transcribed from user-provided SQL*Plus outputs)
+PDB: D_27845_KETHIA_RATIONCALC_DB
+Package: PKG_RATIONCALC PACKAGE VALID; PACKAGE BODY VALID
+USER_ERRORS count: 0
+Function results: GET_RATION_COST(1)=2500; GET_RATION_QUANTITY(1)=10; GET_RATION_CP(1)=1.8; GET_RATION_ENERGY(1)=90; GET_COW_STAGE(2)=early
+Window analysis: feed 2 CP_PERCENT=18 rank 1; stock movements 1 OUT 5 running -5, 2 IN 10 running 5, 3 OUT 90 running -85.

@@ -1,0 +1,174 @@
+Trace file C:\APP\KK\PRODUCT\21C\diag\rdbms\xe\xe\trace\xe_ora_24904.trc
+Oracle Database 21c Express Edition Release 21.0.0.0.0 - Production
+Version 21.3.0.0.0
+Build label:    RDBMS_21.3.0.0.0_WINDOWS.X64_210927
+Windows NT Version V10.0  OS Build 26200
+ORACLE_HOME = C:\app\kk\product\21c\dbhomeXE
+Node name           : DESKTOP-M14K5V4
+CPU                 : 8 - type 86644 physical cores
+Process Affinity    : 0x0000000000000000
+Memory (Avail/Total): Ph:5580M/16227M, Ph+PgF:1171M/17251M 
+Instance name: xe
+Redo thread mounted by this instance: 1
+Oracle process number: 0
+Windows thread id: 24904, image: 
+
+
+*** 2026-12-08T15:01:57.624527+02:00 (CDB$ROOT(1))
+2026-12-08 15:01:57.636 : fsd_notify_cb: FsDirect not implemented
+
+*** 2026-12-08T15:03:05.203024+02:00 (D_27845_KETHIA_RATIONCALC_DB(4))
+*** SESSION ID:(755.16159) 2026-12-08T15:03:05.203024+02:00
+*** SERVICE NAME:(d_27845_kethia_rationcalc_db) 2026-12-08T15:03:05.203024+02:00
+*** MODULE NAME:(SQL*Plus) 2026-12-08T15:03:05.203024+02:00
+*** ACTION NAME:() 2026-12-08T15:03:05.203024+02:00
+*** CLIENT DRIVER:(SQL*PLUS) 2026-12-08T15:03:05.203024+02:00
+*** CONTAINER ID:(4) 2026-12-08T15:03:05.203024+02:00
+*** CLIENT IP:(127.0.0.1) 2026-12-08T15:03:05.203024+02:00
+ 
+CLOSE #1313250522128:c=0,e=8,dep=0,type=1,tim=495621277930
+=====================
+PARSING IN CURSOR #1313250520736 len=96 dep=0 uid=108 oct=3 lid=108 tim=495621280781 hv=223155081 ad='7ffba23228c8' sqlid='0usqbsc6nu4w9'
+SELECT
+    FEED_ID,
+    FEED_NAME,
+    STOCK_KG,
+    REORDER_LEVEL_KG
+FROM FEED
+ORDER BY FEED_ID
+END OF STMT
+PARSE #1313250520736:c=0,e=1894,p=0,cr=0,cu=0,mis=1,r=0,dep=0,og=1,plh=3410037998,tim=495621280781
+EXEC #1313250520736:c=0,e=26,p=0,cr=0,cu=0,mis=0,r=0,dep=0,og=1,plh=3410037998,tim=495621280910
+FETCH #1313250520736:c=0,e=81,p=0,cr=2,cu=0,mis=0,r=1,dep=0,og=1,plh=3410037998,tim=495621281040
+FETCH #1313250520736:c=0,e=3,p=0,cr=0,cu=0,mis=0,r=0,dep=0,og=1,plh=3410037998,tim=495621281366
+STAT #1313250520736 id=1 cnt=1 pid=0 pos=1 obj=75951 op='TABLE ACCESS BY INDEX ROWID FEED (cr=2 pr=0 pw=0 str=1 time=78 us cost=0 size=91 card=1)'
+STAT #1313250520736 id=2 cnt=1 pid=1 pos=1 obj=75953 op='INDEX FULL SCAN PK_FEED (cr=1 pr=0 pw=0 str=1 time=49 us cost=0 size=0 card=1)'
+CLOSE #1313250520736:c=0,e=8,dep=0,type=0,tim=495621286250
+=====================
+PARSING IN CURSOR #1313250519344 len=42 dep=1 uid=0 oct=3 lid=0 tim=495621287627 hv=844002283 ad='7ffb90e3ceb8' sqlid='ftj9uawt4wwzb'
+select condition from cdef$ where rowid=:1
+END OF STMT
+PARSE #1313250519344:c=0,e=37,p=0,cr=0,cu=0,mis=0,r=0,dep=1,og=4,plh=1884964958,tim=495621287626
+EXEC #1313250519344:c=0,e=27,p=0,cr=0,cu=0,mis=0,r=0,dep=1,og=4,plh=1884964958,tim=495621287878
+FETCH #1313250519344:c=0,e=20,p=0,cr=2,cu=0,mis=0,r=1,dep=1,og=4,plh=1884964958,tim=495621287927
+STAT #1313250519344 id=1 cnt=1 pid=0 pos=1 obj=31 op='TABLE ACCESS BY USER ROWID CDEF$ (cr=1 pr=0 pw=0 str=1 time=15 us cost=1 size=15 card=1)'
+CLOSE #1313250519344:c=0,e=81,dep=1,type=1,tim=495621288094
+PARSE #1313250519344:c=0,e=12,p=0,cr=0,cu=0,mis=0,r=0,dep=1,og=4,plh=1884964958,tim=495621288691
+EXEC #1313250519344:c=0,e=14,p=0,cr=0,cu=0,mis=0,r=0,dep=1,og=4,plh=1884964958,tim=495621288748
+FETCH #1313250519344:c=0,e=10,p=0,cr=2,cu=0,mis=0,r=1,dep=1,og=4,plh=1884964958,tim=495621288782
+CLOSE #1313250519344:c=0,e=7,dep=1,type=3,tim=495621288809
+PARSE #1313250519344:c=0,e=10,p=0,cr=0,cu=0,mis=0,r=0,dep=1,og=4,plh=1884964958,tim=495621289247
+EXEC #1313250519344:c=0,e=12,p=0,cr=0,cu=0,mis=0,r=0,dep=1,og=4,plh=1884964958,tim=495621289298
+FETCH #1313250519344:c=0,e=9,p=0,cr=2,cu=0,mis=0,r=1,dep=1,og=4,plh=1884964958,tim=495621289332
+CLOSE #1313250519344:c=0,e=7,dep=1,type=3,tim=495621289358
+=====================
+PARSING IN CURSOR #1313250498752 len=280 dep=1 uid=0 oct=3 lid=0 tim=495621290486 hv=1206160403 ad='7ffb8881f190' sqlid='5ty7pv13y930m'
+select count(*) from sys.col_group_usage$  where obj# = :1 and cols = :2 and trunc(sysdate) = trunc(timestamp) and bitand(flags, :3) = :3 and (cols_range is null and length(:4) = 0 or cols_range is not null and cols_range = dbms_auto_index_internal.merge_cols_str(cols_range, :4))
+END OF STMT
+PARSE #1313250498752:c=0,e=837,p=0,cr=0,cu=0,mis=1,r=0,dep=1,og=4,plh=0,tim=495621290486
+=====================
+PARSING IN CURSOR #1313250494304 len=309 dep=2 uid=0 oct=3 lid=0 tim=495621292799 hv=4216473919 ad='7ffba5b9dfa8' sqlid='2syvqzbxp4k9z'
+select u.name, o.name, a.interface_version#, o.obj#      from association$ a, user$ u, obj$ o                     where a.obj# = :1                                          and a.property = :2                                      and a.statstype# = o.obj#                                and u.user# = o.owner#
+END OF STMT
+PARSE #1313250494304:c=0,e=622,p=0,cr=0,cu=0,mis=1,r=0,dep=2,og=4,plh=0,tim=495621292799
+EXEC #1313250494304:c=0,e=2911,p=0,cr=0,cu=0,mis=1,r=0,dep=2,og=4,plh=3866663607,tim=495621295831
+FETCH #1313250494304:c=0,e=41,p=0,cr=1,cu=0,mis=0,r=0,dep=2,og=4,plh=3866663607,tim=495621295931
+STAT #1313250494304 id=1 cnt=0 pid=0 pos=1 obj=0 op='HASH JOIN  (cr=1 pr=0 pw=0 str=1 time=62 us cost=2 size=113 card=1)'
+STAT #1313250494304 id=2 cnt=0 pid=1 pos=1 obj=0 op='NESTED LOOPS  (cr=1 pr=0 pw=0 str=1 time=51 us cost=2 size=113 card=1)'
+STAT #1313250494304 id=3 cnt=0 pid=2 pos=1 obj=0 op='STATISTICS COLLECTOR  (cr=1 pr=0 pw=0 str=1 time=50 us)'
+STAT #1313250494304 id=4 cnt=0 pid=3 pos=1 obj=0 op='HASH JOIN  (cr=1 pr=0 pw=0 str=1 time=40 us cost=1 size=95 card=1)'
+STAT #1313250494304 id=5 cnt=0 pid=4 pos=1 obj=0 op='NESTED LOOPS  (cr=1 pr=0 pw=0 str=1 time=35 us cost=1 size=95 card=1)'
+STAT #1313250494304 id=6 cnt=0 pid=5 pos=1 obj=0 op='STATISTICS COLLECTOR  (cr=1 pr=0 pw=0 str=1 time=35 us)'
+STAT #1313250494304 id=7 cnt=0 pid=6 pos=1 obj=671 op='TABLE ACCESS BY INDEX ROWID BATCHED ASSOCIATION$ (cr=1 pr=0 pw=0 str=1 time=16 us cost=0 size=52 card=1)'
+STAT #1313250494304 id=8 cnt=0 pid=7 pos=1 obj=672 op='INDEX RANGE SCAN ASSOC1 (cr=1 pr=0 pw=0 str=1 time=14 us cost=0 size=0 card=1)'
+STAT #1313250494304 id=9 cnt=0 pid=5 pos=2 obj=18 op='TABLE ACCESS BY INDEX ROWID BATCHED OBJ$ (cr=0 pr=0 pw=0 str=0 time=0 us cost=1 size=43 card=1)'
+STAT #1313250494304 id=10 cnt=0 pid=9 pos=1 obj=36 op='INDEX RANGE SCAN I_OBJ1 (cr=0 pr=0 pw=0 str=0 time=0 us cost=1 size=0 card=1)'
+STAT #1313250494304 id=11 cnt=0 pid=4 pos=2 obj=18 op='TABLE ACCESS FULL OBJ$ (cr=0 pr=0 pw=0 str=0 time=0 us cost=1 size=43 card=1)'
+STAT #1313250494304 id=12 cnt=0 pid=2 pos=2 obj=22 op='TABLE ACCESS CLUSTER USER$ (cr=0 pr=0 pw=0 str=0 time=0 us cost=1 size=18 card=1)'
+STAT #1313250494304 id=13 cnt=0 pid=12 pos=1 obj=11 op='INDEX UNIQUE SCAN I_USER# (cr=0 pr=0 pw=0 str=0 time=0 us cost=0 size=0 card=1)'
+STAT #1313250494304 id=14 cnt=0 pid=1 pos=2 obj=22 op='TABLE ACCESS FULL USER$ (cr=0 pr=0 pw=0 str=0 time=0 us cost=1 size=18 card=1)'
+CLOSE #1313250494304:c=0,e=6,dep=2,type=0,tim=495621296684
+=====================
+PARSING IN CURSOR #1313250481456 len=192 dep=2 uid=0 oct=3 lid=0 tim=495621297104 hv=3136611056 ad='7ffba5b89088' sqlid='2xyb5d6xg9srh'
+select a.default_cpu_cost, a.default_io_cost             from association$ a                                      where a.obj# = :1                                          and a.property = :2
+END OF STMT
+PARSE #1313250481456:c=0,e=396,p=0,cr=0,cu=0,mis=1,r=0,dep=2,og=4,plh=0,tim=495621297104
+EXEC #1313250481456:c=0,e=748,p=0,cr=0,cu=0,mis=1,r=0,dep=2,og=4,plh=2664560884,tim=495621297949
+FETCH #1313250481456:c=0,e=6,p=0,cr=1,cu=0,mis=0,r=0,dep=2,og=4,plh=2664560884,tim=495621298013
+STAT #1313250481456 id=1 cnt=0 pid=0 pos=1 obj=671 op='TABLE ACCESS BY INDEX ROWID BATCHED ASSOCIATION$ (cr=1 pr=0 pw=0 str=1 time=8 us cost=0 size=52 card=1)'
+STAT #1313250481456 id=2 cnt=0 pid=1 pos=1 obj=672 op='INDEX RANGE SCAN ASSOC1 (cr=1 pr=0 pw=0 str=1 time=7 us cost=0 size=0 card=1)'
+CLOSE #1313250481456:c=8,e=7,dep=2,type=0,tim=495621298172
+EXEC #1313250498752:c=15301,e=8561,p=0,cr=2,cu=0,mis=1,r=0,dep=1,og=4,plh=1347681019,tim=495621299228
+FETCH #1313250498752:c=15,e=15,p=0,cr=1,cu=0,mis=0,r=1,dep=1,og=4,plh=1347681019,tim=495621299335
+STAT #1313250498752 id=1 cnt=1 pid=0 pos=1 obj=0 op='SORT AGGREGATE (cr=1 pr=0 pw=0 str=1 time=29 us)'
+STAT #1313250498752 id=2 cnt=0 pid=1 pos=1 obj=690 op='TABLE ACCESS BY INDEX ROWID COL_GROUP_USAGE$ (cr=1 pr=0 pw=0 str=1 time=12 us cost=1 size=22 card=1)'
+STAT #1313250498752 id=3 cnt=0 pid=2 pos=1 obj=691 op='INDEX UNIQUE SCAN PK_COL_GROUP_USAGE$ (cr=1 pr=0 pw=0 str=1 time=12 us cost=0 size=0 card=1)'
+CLOSE #1313250498752:c=1,e=1,dep=1,type=3,tim=495621299919
+=====================
+PARSING IN CURSOR #1313250478152 len=380 dep=1 uid=0 oct=189 lid=0 tim=495621301568 hv=504482607 ad='7ffba55dd018' sqlid='gwj42q4g13ktg'
+merge into sys.col_group_usage$ d using (select :1 obj#, :2 cols from dual) s on (d.obj# = s.obj# and d.cols = s.cols) when matched then update set d.timestamp = :3, d.flags = d.flags + :4 - bitand(d.flags, :4), d.cols_range = dbms_auto_index_internal.merge_cols_str(d.cols_range, :5) when not matched then insert (obj#, cols, timestamp, flags, cols_range) values (:1,:2,:3,:4,:5)
+END OF STMT
+PARSE #1313250478152:c=1577,e=1577,p=0,cr=0,cu=0,mis=1,r=0,dep=1,og=4,plh=0,tim=495621301567
+EXEC #1313250478152:c=3912,e=3911,p=0,cr=2,cu=4,mis=1,r=1,dep=1,og=4,plh=2584145072,tim=495621305659
+STAT #1313250478152 id=1 cnt=0 pid=0 pos=1 obj=0 op='MERGE  COL_GROUP_USAGE$ (cr=2 pr=0 pw=0 str=1 time=187 us)'
+STAT #1313250478152 id=2 cnt=1 pid=1 pos=1 obj=0 op='VIEW  (cr=1 pr=0 pw=0 str=1 time=16 us)'
+STAT #1313250478152 id=3 cnt=1 pid=2 pos=1 obj=0 op='NESTED LOOPS OUTER (cr=1 pr=0 pw=0 str=1 time=14 us cost=3 size=22 card=1)'
+STAT #1313250478152 id=4 cnt=1 pid=3 pos=1 obj=0 op='FAST DUAL  (cr=0 pr=0 pw=0 str=1 time=1 us cost=2 size=0 card=1)'
+STAT #1313250478152 id=5 cnt=0 pid=3 pos=2 obj=690 op='TABLE ACCESS BY INDEX ROWID COL_GROUP_USAGE$ (cr=1 pr=0 pw=0 str=1 time=10 us cost=1 size=22 card=1)'
+STAT #1313250478152 id=6 cnt=0 pid=5 pos=1 obj=691 op='INDEX UNIQUE SCAN PK_COL_GROUP_USAGE$ (cr=1 pr=0 pw=0 str=1 time=9 us cost=0 size=0 card=1)'
+CLOSE #1313250478152:c=1,e=1,dep=1,type=3,tim=495621306095
+=====================
+PARSING IN CURSOR #1313250520736 len=251 dep=0 uid=108 oct=3 lid=108 tim=495621307125 hv=1878555071 ad='7ffb8b8ca548' sqlid='765uzhxrzhydz'
+SELECT
+    RP.PLAN_ID,
+    RP.COW_ID,
+    COUNT(RI.FEED_ID) AS NUMBER_OF_FEEDS,
+    NVL(SUM(RI.QTY_KG), 0) AS TOTAL_QUANTITY
+FROM RATION_PLAN RP
+LEFT JOIN RATION_ITEM RI
+    ON RP.PLAN_ID = RI.PLAN_ID
+GROUP BY RP.PLAN_ID, RP.COW_ID
+ORDER BY RP.PLAN_ID
+END OF STMT
+PARSE #1313250520736:c=23197,e=20743,p=0,cr=11,cu=5,mis=1,r=0,dep=0,og=1,plh=3679981309,tim=495621307125
+EXEC #1313250520736:c=174,e=174,p=0,cr=0,cu=0,mis=0,r=0,dep=0,og=1,plh=3679981309,tim=495621307426
+FETCH #1313250520736:c=414,e=669,p=0,cr=10,cu=0,mis=0,r=1,dep=0,og=1,plh=3679981309,tim=495621308410
+FETCH #1313250520736:c=0,e=5,p=0,cr=0,cu=0,mis=0,r=0,dep=0,og=1,plh=3679981309,tim=495621308880
+STAT #1313250520736 id=1 cnt=1 pid=0 pos=1 obj=0 op='SORT GROUP BY (cr=10 pr=0 pw=0 str=1 time=700 us cost=1 size=65 card=1)'
+STAT #1313250520736 id=2 cnt=1 pid=1 pos=1 obj=0 op='NESTED LOOPS OUTER (cr=10 pr=0 pw=0 str=1 time=646 us cost=0 size=65 card=1)'
+STAT #1313250520736 id=3 cnt=1 pid=2 pos=1 obj=0 op='VIEW  index$_join$_001 (cr=8 pr=0 pw=0 str=1 time=574 us cost=0 size=26 card=1)'
+STAT #1313250520736 id=4 cnt=1 pid=3 pos=1 obj=0 op='HASH JOIN  (cr=8 pr=0 pw=0 str=1 time=570 us)'
+STAT #1313250520736 id=5 cnt=1 pid=4 pos=1 obj=76003 op='INDEX FAST FULL SCAN IDX_RPLAN_COW (cr=4 pr=0 pw=0 str=1 time=82 us cost=0 size=26 card=1)'
+STAT #1313250520736 id=6 cnt=1 pid=4 pos=2 obj=75971 op='INDEX FAST FULL SCAN PK_RATION_PLAN (cr=4 pr=0 pw=0 str=1 time=14 us cost=0 size=26 card=1)'
+STAT #1313250520736 id=7 cnt=1 pid=2 pos=2 obj=75972 op='TABLE ACCESS BY INDEX ROWID BATCHED RATION_ITEM (cr=2 pr=0 pw=0 str=1 time=64 us cost=0 size=39 card=1)'
+STAT #1313250520736 id=8 cnt=1 pid=7 pos=1 obj=76004 op='INDEX RANGE SCAN IDX_RITEM_PLAN (cr=1 pr=0 pw=0 str=1 time=55 us cost=0 size=0 card=1)'
+CLOSE #1313250520736:c=0,e=7,dep=0,type=0,tim=495621311760
+EXEC #1313250498752:c=0,e=36,p=0,cr=0,cu=0,mis=0,r=0,dep=1,og=4,plh=1347681019,tim=495621312661
+FETCH #1313250498752:c=0,e=20,p=0,cr=2,cu=0,mis=0,r=1,dep=1,og=4,plh=1347681019,tim=495621312726
+CLOSE #1313250498752:c=0,e=0,dep=1,type=3,tim=495621312767
+EXEC #1313250478152:c=7113,e=2193,p=0,cr=2,cu=3,mis=0,r=1,dep=1,og=4,plh=2584145072,tim=495621314989
+CLOSE #1313250478152:c=1,e=0,dep=1,type=3,tim=495621315093
+=====================
+PARSING IN CURSOR #1313250520736 len=158 dep=0 uid=108 oct=3 lid=108 tim=495621316011 hv=4022062190 ad='7ffba58e4dd8' sqlid='bh39mu3rvrm3f'
+SELECT
+    TABLE_NAME,
+    ACTION,
+    RESULT,
+    COUNT(*) AS ATTEMPTS
+FROM AUDIT_LOG
+GROUP BY TABLE_NAME, ACTION, RESULT
+ORDER BY TABLE_NAME, ACTION, RESULT
+END OF STMT
+PARSE #1313250520736:c=8134,e=4155,p=0,cr=4,cu=4,mis=1,r=0,dep=0,og=1,plh=494144474,tim=495621316010
+EXEC #1313250520736:c=31,e=31,p=0,cr=0,cu=0,mis=0,r=0,dep=0,og=1,plh=494144474,tim=495621316143
+FETCH #1313250520736:c=72,e=72,p=0,cr=6,cu=0,mis=0,r=1,dep=0,og=1,plh=494144474,tim=495621316266
+FETCH #1313250520736:c=15,e=15,p=0,cr=0,cu=0,mis=0,r=5,dep=0,og=1,plh=494144474,tim=495621317028
+STAT #1313250520736 id=1 cnt=6 pid=0 pos=1 obj=0 op='SORT GROUP BY (cr=6 pr=0 pw=0 str=1 time=76 us cost=3 size=42 card=1)'
+STAT #1313250520736 id=2 cnt=9 pid=1 pos=1 obj=75982 op='TABLE ACCESS FULL AUDIT_LOG (cr=6 pr=0 pw=0 str=1 time=51 us cost=2 size=42 card=1)'
+CLOSE #1313250520736:c=9,e=9,dep=0,type=0,tim=495621322517
+=====================
+PARSING IN CURSOR #1313250520736 len=35 dep=0 uid=108 oct=42 lid=108 tim=495621322618 hv=4067503723 ad='0' sqlid='0pgs023t72bmb'
+ALTER SESSION SET SQL_TRACE = FALSE
+END OF STMT
+PARSE #1313250520736:c=15,e=15,p=0,cr=0,cu=0,mis=0,r=0,dep=0,og=0,plh=0,tim=495621322618
+EXEC #1313250520736:c=81,e=81,p=0,cr=0,cu=0,mis=0,r=0,dep=0,og=0,plh=0,tim=495621322777

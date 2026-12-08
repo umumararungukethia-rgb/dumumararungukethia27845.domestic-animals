@@ -1,0 +1,96 @@
+Trace file C:\APP\KK\PRODUCT\21C\diag\rdbms\xe\xe\trace\xe_ora_23144.trc
+Oracle Database 21c Express Edition Release 21.0.0.0.0 - Production
+Version 21.3.0.0.0
+Build label:    RDBMS_21.3.0.0.0_WINDOWS.X64_210927
+Windows NT Version V10.0  OS Build 26200
+ORACLE_HOME = C:\app\kk\product\21c\dbhomeXE
+Node name           : DESKTOP-M14K5V4
+CPU                 : 8 - type 86644 physical cores
+Process Affinity    : 0x0000000000000000
+Memory (Avail/Total): Ph:5659M/16227M, Ph+PgF:1380M/17251M 
+Instance name: xe
+Redo thread mounted by this instance: 1
+Oracle process number: 0
+Windows thread id: 23144, image: 
+
+
+*** 2026-12-08T14:48:39.068580+02:00 (CDB$ROOT(1))
+2026-12-08 14:48:39.065 : fsd_notify_cb: FsDirect not implemented
+
+*** 2026-12-08T14:55:49.837352+02:00 (D_27845_KETHIA_RATIONCALC_DB(4))
+*** SESSION ID:(755.10393) 2026-12-08T14:55:49.837352+02:00
+*** SERVICE NAME:(d_27845_kethia_rationcalc_db) 2026-12-08T14:55:49.837352+02:00
+*** MODULE NAME:(SQL*Plus) 2026-12-08T14:55:49.837352+02:00
+*** ACTION NAME:() 2026-12-08T14:55:49.837352+02:00
+*** CLIENT DRIVER:(SQL*PLUS) 2026-12-08T14:55:49.837352+02:00
+*** CONTAINER ID:(4) 2026-12-08T14:55:49.837352+02:00
+*** CLIENT IP:(127.0.0.1) 2026-12-08T14:55:49.837352+02:00
+ 
+CLOSE #1313250522128:c=0,e=8,dep=0,type=1,tim=495185906262
+=====================
+PARSING IN CURSOR #1313250522128 len=42 dep=1 uid=0 oct=3 lid=0 tim=495185911588 hv=844002283 ad='7ffb90e3ceb8' sqlid='ftj9uawt4wwzb'
+select condition from cdef$ where rowid=:1
+END OF STMT
+PARSE #1313250522128:c=376,e=376,p=0,cr=0,cu=0,mis=1,r=0,dep=1,og=4,plh=0,tim=495185911587
+EXEC #1313250522128:c=4150,e=4149,p=0,cr=0,cu=0,mis=1,r=0,dep=1,og=4,plh=1884964958,tim=495185915925
+FETCH #1313250522128:c=22,e=21,p=0,cr=2,cu=0,mis=0,r=1,dep=1,og=4,plh=1884964958,tim=495185916054
+STAT #1313250522128 id=1 cnt=1 pid=0 pos=1 obj=31 op='TABLE ACCESS BY USER ROWID CDEF$ (cr=1 pr=0 pw=0 str=1 time=16 us cost=1 size=15 card=1)'
+CLOSE #1313250522128:c=78,e=78,dep=1,type=0,tim=495185916157
+=====================
+PARSING IN CURSOR #1313250494624 len=280 dep=1 uid=0 oct=3 lid=0 tim=495185916539 hv=1206160403 ad='7ffb8881f190' sqlid='5ty7pv13y930m'
+select count(*) from sys.col_group_usage$  where obj# = :1 and cols = :2 and trunc(sysdate) = trunc(timestamp) and bitand(flags, :3) = :3 and (cols_range is null and length(:4) = 0 or cols_range is not null and cols_range = dbms_auto_index_internal.merge_cols_str(cols_range, :4))
+END OF STMT
+EXEC #1313250494624:c=32,e=32,p=0,cr=0,cu=0,mis=0,r=0,dep=1,og=4,plh=1347681019,tim=495185916539
+FETCH #1313250494624:c=18,e=18,p=0,cr=2,cu=0,mis=0,r=1,dep=1,og=4,plh=1347681019,tim=495185916635
+CLOSE #1313250494624:c=1,e=1,dep=1,type=3,tim=495185916661
+=====================
+PARSING IN CURSOR #1313250487256 len=380 dep=1 uid=0 oct=189 lid=0 tim=495185919501 hv=504482607 ad='7ffba55dd018' sqlid='gwj42q4g13ktg'
+merge into sys.col_group_usage$ d using (select :1 obj#, :2 cols from dual) s on (d.obj# = s.obj# and d.cols = s.cols) when matched then update set d.timestamp = :3, d.flags = d.flags + :4 - bitand(d.flags, :4), d.cols_range = dbms_auto_index_internal.merge_cols_str(d.cols_range, :5) when not matched then insert (obj#, cols, timestamp, flags, cols_range) values (:1,:2,:3,:4,:5)
+END OF STMT
+EXEC #1313250487256:c=2804,e=2804,p=0,cr=2,cu=3,mis=0,r=1,dep=1,og=4,plh=2584145072,tim=495185919501
+CLOSE #1313250487256:c=1,e=1,dep=1,type=3,tim=495185919723
+=====================
+PARSING IN CURSOR #1313250908536 len=82 dep=0 uid=108 oct=3 lid=108 tim=495185920343 hv=1386073848 ad='7ffba0bcdcc8' sqlid='6y27jjt99vmrs'
+SELECT PLAN_ID, FEED_ID, QTY_KG
+FROM RATION_ITEM
+WHERE PLAN_ID = 1
+AND FEED_ID = 2
+END OF STMT
+PARSE #1313250908536:c=9967,e=9982,p=0,cr=6,cu=4,mis=1,r=0,dep=0,og=1,plh=369976950,tim=495185920342
+EXEC #1313250908536:c=0,e=24,p=0,cr=0,cu=0,mis=0,r=0,dep=0,og=1,plh=369976950,tim=495185920454
+FETCH #1313250908536:c=0,e=20,p=0,cr=2,cu=0,mis=0,r=1,dep=0,og=1,plh=369976950,tim=495185920525
+STAT #1313250908536 id=1 cnt=1 pid=0 pos=1 obj=75972 op='TABLE ACCESS BY INDEX ROWID RATION_ITEM (cr=2 pr=0 pw=0 str=1 time=19 us cost=0 size=39 card=1)'
+STAT #1313250908536 id=2 cnt=1 pid=1 pos=1 obj=75973 op='INDEX UNIQUE SCAN PK_RATION_ITEM (cr=1 pr=0 pw=0 str=1 time=10 us cost=0 size=0 card=1)'
+FETCH #1313250908536:c=0,e=1,p=0,cr=0,cu=0,mis=0,r=0,dep=0,og=0,plh=369976950,tim=495185921470
+CLOSE #1313250908536:c=0,e=5,dep=0,type=0,tim=495185922719
+=====================
+PARSING IN CURSOR #1313192776392 len=42 dep=1 uid=0 oct=3 lid=0 tim=495185923360 hv=844002283 ad='7ffb90e3ceb8' sqlid='ftj9uawt4wwzb'
+select condition from cdef$ where rowid=:1
+END OF STMT
+PARSE #1313192776392:c=0,e=23,p=0,cr=0,cu=0,mis=0,r=0,dep=1,og=4,plh=1884964958,tim=495185923359
+EXEC #1313192776392:c=0,e=20,p=0,cr=0,cu=0,mis=0,r=0,dep=1,og=4,plh=1884964958,tim=495185923479
+FETCH #1313192776392:c=0,e=16,p=0,cr=2,cu=0,mis=0,r=1,dep=1,og=4,plh=1884964958,tim=495185923519
+STAT #1313192776392 id=1 cnt=1 pid=0 pos=1 obj=31 op='TABLE ACCESS BY USER ROWID CDEF$ (cr=1 pr=0 pw=0 str=1 time=11 us cost=1 size=15 card=1)'
+CLOSE #1313192776392:c=0,e=78,dep=1,type=0,tim=495185923617
+=====================
+PARSING IN CURSOR #1313250522128 len=76 dep=0 uid=108 oct=3 lid=108 tim=495185924306 hv=1522363113 ad='7ffb94f190c0' sqlid='aahf8cxdbuur9'
+SELECT PLAN_ID, COW_ID, PLAN_DATE, STATUS
+FROM RATION_PLAN
+WHERE PLAN_ID = 1
+END OF STMT
+PARSE #1313250522128:c=0,e=1521,p=0,cr=2,cu=0,mis=1,r=0,dep=0,og=1,plh=1146708077,tim=495185924306
+EXEC #1313250522128:c=0,e=16,p=0,cr=0,cu=0,mis=0,r=0,dep=0,og=1,plh=1146708077,tim=495185924403
+FETCH #1313250522128:c=0,e=25,p=0,cr=2,cu=0,mis=0,r=1,dep=0,og=1,plh=1146708077,tim=495185924483
+STAT #1313250522128 id=1 cnt=1 pid=0 pos=1 obj=75969 op='TABLE ACCESS BY INDEX ROWID RATION_PLAN (cr=2 pr=0 pw=0 str=1 time=24 us cost=0 size=47 card=1)'
+STAT #1313250522128 id=2 cnt=1 pid=1 pos=1 obj=75971 op='INDEX UNIQUE SCAN PK_RATION_PLAN (cr=1 pr=0 pw=0 str=1 time=13 us cost=0 size=0 card=1)'
+FETCH #1313250522128:c=0,e=1,p=0,cr=0,cu=0,mis=0,r=0,dep=0,og=0,plh=1146708077,tim=495185924948
+CLOSE #1313250522128:c=0,e=8,dep=0,type=0,tim=495185926116
+=====================
+PARSING IN CURSOR #1313250522128 len=35 dep=0 uid=108 oct=42 lid=108 tim=495185926481 hv=4067503723 ad='0' sqlid='0pgs023t72bmb'
+ALTER SESSION SET SQL_TRACE = FALSE
+END OF STMT
+PARSE #1313250522128:c=0,e=272,p=0,cr=0,cu=0,mis=0,r=0,dep=0,og=0,plh=0,tim=495185926481
+EXEC #1313250522128:c=0,e=73,p=0,cr=0,cu=0,mis=0,r=0,dep=0,og=0,plh=0,tim=495185926648
+
+*** 2026-12-08T15:01:45.473561+02:00 (CDB$ROOT(1))
+ksmddg: DGA destroyed

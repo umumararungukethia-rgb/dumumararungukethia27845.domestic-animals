@@ -1,0 +1,6 @@
+-- Student: Umumararungu Kethia | ID: 27845 | Group: C
+-- Project: Domestic Animal Ration Calculator (rationCalc)
+-- Course: INSY 8311 | Phase V - PL/SQL Development
+-- Public procedure 5: GENERATE_STOCK_ALERTS.
+-- Implementation is compiled as part of PKG_RATIONCALC.
+-- Run ../packages/01_pkg_rationcalc_spec.sql then ../packages/02_pkg_rationcalc_body.sql.
